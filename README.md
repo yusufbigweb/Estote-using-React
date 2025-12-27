@@ -113,11 +113,3 @@ Frontend Developer | React Enthusiast
 ⭐ If you like this project, don’t forget to **star the repository**!
 
 ---
-
-If you want, I can also:
-
-* Add **badges (React, Vite, Tailwind)**
-* Write a **short GitHub description**
-* Convert this README into **professional or Hinglish style**
-
-Just tell me 👍
